@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aux Deux Éléphants — Commerce de détail à Lèves (28)</title>
+<meta name="description" content="Aux Deux Éléphants, commerce de détail à Lèves en Eure-et-Loir (28). Sélection soignée, conseils personnalisés et devis gratuit sur demande. Intervention à Lèves, Chartres et alentours.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0f172a"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%231d3557%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2716%27 font-family=%27system-ui%27 font-weight=%27700%27 fill=%27%23fff%27 text-anchor=%27middle%27%3EA%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --ink:#1f2937;
+    --ink-soft:#44505f;
+    --paper:#ffffff;
+    --paper-alt:#f4f2ee;
+    --line:#e2ddd3;
+    --brand-dark:#0f172a;
+    --brand-dark-2:#1e293b;
+    --accent:#a8460a;
+    --accent-dark:#7c3407;
+    --focus:#0b5fff;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.55;
+    padding-bottom:0;
+  }
+  img,svg{display:block}
+  .container{
+    width:100%;
+    max-width:1120px;
+    margin:0 auto;
+    padding:0 24px;
+  }
+  a{color:inherit}
+  .skip-link{
+    position:absolute;
+    left:-9999px;
+    top:0;
+    background:var(--brand-dark);
+    color:#fff;
+    padding:12px 18px;
+    z-index:100;
+    border-radius:0 0 6px 0;
+  }
+  .skip-link:focus{left:0}
+  a:focus-visible,button:focus-visible{
+    outline:3px solid var(--focus);
+    outline-offset:2px;
+  }
+
+  /* Header */
+  .site-header{
+    border-bottom:1px solid var(--line);
+    background:var(--paper);
+    position:sticky;
+    top:0;
+    z-index:50;
+  }
+  .header-inner{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:16px;
+    padding-top:14px;
+    padding-bottom:14px;
+    flex-wrap:wrap;
+  }
+  .logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-weight:800;
+    font-size:1.05rem;
+    letter-spacing:.02em;
+    text-decoration:none;
+    color:var(--brand-dark);
+  }
+  .logo svg{flex-shrink:0}
+  .main-nav ul{
+    list-style:none;
+    display:flex;
+    gap:22px;
+    margin:0;
+    padding:0;
+    flex-wrap:wrap;
+  }
+  .main-nav a{
+    text-decoration:none;
+    font-weight:600;
+    font-size:.95rem;
+    color:var(--ink-soft);
+    padding:6px 2px;
+    border-bottom:2px solid transparent;
+  }
+  .main-nav a:hover{
+    color:var(--accent-dark);
+    border-bottom-color:var(--accent);
+  }
+
+  /* Buttons */
+  .btn{
+    display:inline-block;
+    text-decoration:none;
+    font-weight:700;
+    font-size:.98rem;
+    padding:13px 24px;
+    border-radius:8px;
+    border:2px solid transparent;
+    line-height:1.2;
+  }
+  .btn-primary{
+    background:var(--accent);
+    color:#ffffff;
+  }
+  .btn-primary:hover{background:var(--accent-dark)}
+  .btn-secondary{
+    background:transparent;
+    color:var(--paper);
+    border-color:rgba(255,255,255,.75);
+  }
+  .btn-secondary:hover{background:rgba(255,255,255,.12)}
+  .btn-header{
+    padding:10px 18px;
+    font-size:.92rem;
+  }
+
+  /* Hero */
+  .hero{
+    background:linear-gradient(135deg,var(--brand-dark) 0%,var(--brand-dark-2) 55%,#2b3b52 100%);
+    color:#f4f2ee;
+    padding:88px 0 96px;
+  }
+  .hero-inner{
+    max-width:760px;
+  }
+  .hero-badge{
+    display:inline-block;
+    font-size:.82rem;
+    font-weight:700;
+    letter-spacing:.06em;
+    text-transform:uppercase;
+    color:#e7c9a8;
+    background:rgba(168,70,10,.25);
+    border:1px solid rgba(231,201,168,.35);
+    padding:6px 14px;
+    border-radius:999px;
+    margin-bottom:22px;
+  }
+  h1{
+    font-size:clamp(2.1rem,4.8vw,3.2rem);
+    line-height:1.12;
+    margin:0 0 16px;
+    font-weight:800;
+    letter-spacing:-.01em;
+  }
+  .tagline{
+    font-size:1.2rem;
+    font-weight:600;
+    margin:0 0 14px;
+    color:#f4f2ee;
+  }
+  .hero-text{
+    font-size:1.05rem;
+    color:#cbd3de;
+    margin:0 0 34px;
+    max-width:56ch;
+  }
+  .hero-ctas{
+    display:flex;
+    gap:16px;
+    flex-wrap:wrap;
+  }
+
+  /* Sections */
+  .section{padding:72px 0}
+  .section-alt{background:var(--paper-alt)}
+  h2{
+    font-size:clamp(1.5rem,3vw,2rem);
+    margin:0 0 12px;
+    font-weight:800;
+    color:var(--brand-dark);
+  }
+  .section-lead{
+    color:var(--ink-soft);
+    max-width:62ch;
+    margin:0 0 40px;
+    font-size:1.05rem;
+  }
+
+  /* Cards */
+  .cards{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:24px;
+  }
+  .card{
+    background:var(--paper);
+    border:1px solid var(--line);
+    border-radius:12px;
+    padding:28px 24px;
+  }
+  .section-alt .card{background:var(--paper)}
+  .card-icon{
+    width:48px;
+    height:48px;
+    border-radius:10px;
+    background:linear-gradient(135deg,var(--accent),var(--accent-dark));
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin-bottom:18px;
+  }
+  .card-icon svg{stroke:#fff}
+  .card h3{
+    font-size:1.12rem;
+    margin:0 0 10px;
+    color:var(--brand-dark);
+    font-weight:700;
+  }
+  .card p{
+    margin:0;
+    color:var(--ink-soft);
+    font-size:.98rem;
+  }
+
+  /* Zone */
+  .zone-list{
+    list-style:none;
+    margin:28px 0 0;
+    padding:0;
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+  }
+  .zone-list li{
+    background:var(--paper);
+    border:1px solid var(--line);
+    padding:9px 16px;
+    border-radius:999px;
+    font-weight:600;
+    font-size:.92rem;
+    color:var(--brand-dark);
+  }
+
+  /* Contact / CTA section */
+  .section-cta{
+    background:linear-gradient(135deg,var(--brand-dark) 0%,var(--brand-dark-2) 100%);
+    color:#f4f2ee;
+    text-align:center;
+  }
+  .section-cta h2{color:#fff}
+  .section-cta .section-lead{
+    color:#cbd3de;
+    margin-left:auto;
+    margin-right:auto;
+  }
+  .section-cta .note{
+    margin-top:16px;
+    font-size:.92rem;
+    color:#b9c2ce;
+  }
+
+  /* Footer */
+  .site-footer{
+    background:#0b1220;
+    color:#aab2bf;
+    padding:28px 0 96px;
+    font-size:.88rem;
+  }
+  .site-footer .container{
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:8px;
+  }
+
+  /* Sticky mobile CTA */
+  .sticky-cta{
+    position:fixed;
+    left:0;
+    right:0;
+    bottom:0;
+    display:none;
+    text-align:center;
+    background:var(--accent);
+    color:#fff;
+    font-weight:800;
+    font-size:1rem;
+    padding:16px 12px;
+    text-decoration:none;
+    z-index:60;
+    box-shadow:0 -4px 14px rgba(0,0,0,.18);
+  }
+  .sticky-cta:hover{background:var(--accent-dark)}
+
+  @media (max-width: 860px){
+    .main-nav{display:none}
+    .cards{grid-template-columns:1fr}
+  }
+
+  @media (max-width: 640px){
+    .sticky-cta{display:block}
+    body{padding-bottom:72px}
+    .hero{padding:56px 0 64px}
+    .section{padding:52px 0}
+    .header-inner .btn-header{display:none}
+  }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Aller au contenu principal</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="Aux Deux Éléphants, retour en haut de page">
+      <svg width="34" height="34" viewBox="0 0 48 48" fill="none" aria-hidden="true" focusable="false">
+        <circle cx="24" cy="24" r="24" fill="#0f172a"/>
+        <path d="M14 30c0-7 4-12 10-12s10 5 10 12" stroke="#e7c9a8" stroke-width="2" stroke-linecap="round" fill="none"/>
+        <circle cx="18" cy="21" r="1.6" fill="#e7c9a8"/>
+        <circle cx="30" cy="21" r="1.6" fill="#e7c9a8"/>
+        <path d="M24 24v8c0 1.6 1.2 3 3 3" stroke="#e7c9a8" stroke-width="2" stroke-linecap="round" fill="none"/>
+      </svg>
+      <span>AUX DEUX ÉLÉPHANTS</span>
+    </a>
+    <nav class="main-nav" aria-label="Navigation principale">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#zone">Zone d'intervention</a></li>
+        <li><a href="#pourquoi">Pourquoi nous</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-primary btn-header" href="mailto:contact@aux-deux-elephants.fr">Nous contacter</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-inner">
+      <span class="hero-badge">Commerce de détail · Lèves (28)</span>
+      <h1>Aux Deux Éléphants</h1>
+      <p class="tagline">Votre commerce de détail de confiance à Lèves, en Eure-et-Loir</p>
+      <p class="hero-text">Une sélection soignée, des conseils personnalisés et un service de proximité réactif, au plus près de vos besoins du quotidien.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="mailto:contact@aux-deux-elephants.fr">Nous contacter</a>
+        <a class="btn btn-secondary" href="#services">Découvrir nos services</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <div class="container">
+      <h2>Nos services</h2>
+      <p class="section-lead">Un accompagnement complet pensé pour les particuliers et professionnels du secteur, avec un devis gratuit sur simple demande.</p>
+      <div class="cards">
+        <article class="card">
+          <div class="card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
+              <path d="M6 8h12l-1 12H7L6 8Z" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M9 8V6a3 3 0 0 1 6 0v2" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>Vente & sélection de produits</h3>
+          <p>Une gamme de produits choisis avec soin pour allier qualité, praticité et bon rapport qualité-prix.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
+              <path d="M4 5h16v11H8l-4 4V5Z" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M8 10h8M8 13h5" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>Conseils personnalisés</h3>
+          <p>Un accueil à l'écoute pour vous orienter vers le produit le plus adapté à votre besoin, sans pression.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
+              <path d="M4 7l8-4 8 4-8 4-8-4Z" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M4 7v10l8 4 8-4V7" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M12 11v10" stroke-width="2"/>
+            </svg>
+          </div>
+          <h3>Commande & réservation</h3>
+          <p>Réservez ou commandez un article et retirez-le en boutique, avec un suivi réactif de votre demande.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="zone">
+    <div class="container">
+      <h2>Zone d'intervention</h2>
+      <p class="section-lead">Aux Deux Éléphants accueille sa clientèle à Lèves et sert les communes voisines en Eure-et-Loir (28).</p>
+      <ul class="zone-list">
+        <li>Lèves</li>
+        <li>Chartres</li>
+        <li>Mainvilliers</li>
+        <li>Le Coudray</li>
+        <li>Luisant</li>
+        <li>Nogent-le-Phaye</li>
+        <li>et environs (28)</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="pourquoi">
+    <div class="container">
+      <h2>Pourquoi nous choisir</h2>
+      <p class="section-lead">Un commerce à taille humaine, ancré localement et attentif à chaque demande.</p>
+      <div class="cards">
+        <article class="card">
+          <div class="card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
+              <path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5L12 3Z" stroke-width="2" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3>Devis gratuit</h3>
+          <p>Un devis gratuit et sans engagement, établi sur simple demande selon votre besoin.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
+              <path d="M12 21s-7-5.2-9.5-9.6C.8 7.9 2.6 4.5 6 4c2-.3 3.7.7 6 3 2.3-2.3 4-3.3 6-3 3.4.5 5.2 3.9 3.5 7.4C19 15.8 12 21 12 21Z" stroke-width="2" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3>Ancrage local</h3>
+          <p>Un commerce implanté à Lèves, proche de sa clientèle et engagé pour le commerce de proximité.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
+              <path d="M13 3 4 14h7l-1 7 9-11h-7l1-7Z" stroke-width="2" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3>Réactivité</h3>
+          <p>Une équipe disponible qui répond rapidement à vos demandes et sollicitations.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-cta" id="contact">
+    <div class="container">
+      <h2>Contactez-nous</h2>
+      <p class="section-lead">Une question, un besoin spécifique ? Écrivez-nous, nous revenons vers vous rapidement avec un devis gratuit.</p>
+      <a class="btn btn-primary" href="mailto:contact@aux-deux-elephants.fr">Nous contacter</a>
+      <p class="note">Devis gratuit sur demande — Lèves, Eure-et-Loir (28)</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; <span id="year">2026</span> Aux Deux Éléphants — Lèves (28), Eure-et-Loir, France</p>
+    <p>Commerce de détail</p>
+  </div>
+</footer>
+
+<a class="sticky-cta" href="mailto:contact@aux-deux-elephants.fr">Devis gratuit — Nous contacter</a>
+
+<script defer>
+  var y = document.getElementById('year');
+  if (y) { y.textContent = new Date().getFullYear(); }
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Aux Deux Éléphants",
+  "description": "Commerce de détail à Lèves en Eure-et-Loir, sélection de produits, conseils personnalisés et devis gratuit sur demande.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Lèves",
+    "postalCode": "28300",
+    "addressRegion": "Eure-et-Loir",
+    "addressCountry": "FR"
+  },
+  "areaServed": "Lèves et environs (Eure-et-Loir, 28)",
+  "priceRange": "€€"
+}
+</script>
+</body>
+</html>
